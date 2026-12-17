@@ -1,0 +1,28 @@
+[package]
+name = "cormorant-garamond"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Cormorant Garamond typeface as embedded font assets for the Smearor ecosystem - 10 OpenType variants behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["bold", "bold-italic", "italic", "light", "light-italic", "medium", "medium-italic", "regular", "semi-bold", "semi-bold-italic"]
+bold = []
+bold-italic = []
+italic = []
+light = []
+light-italic = []
+medium = []
+medium-italic = []
+regular = []
+semi-bold = []
+semi-bold-italic = []
+
+[dependencies]
+smearor-commons-font.workspace = true
